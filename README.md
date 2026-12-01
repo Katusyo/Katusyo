@@ -17,14 +17,13 @@ I'm open to front-end, back-end and full stack roles.
 
 ## Featured projects
 
-- **Battleship** -- the classic strategy game in vanilla JavaScript. Game logic built test-first with Jest (25 tests), a hunt-and-target AI opponent, drag-and-drop ship placement, and a 2-player pass-and-play mode.
+- **[Battleship](https://github.com/Katusyo/battleship)** -- the classic strategy game in vanilla JavaScript. Game logic built test-first with Jest (25 tests), a hunt-and-target AI opponent, drag-and-drop ship placement, and a 2-player pass-and-play mode.
   [Play it live](https://katusyo.github.io/battleship/)
-- **Todo List** -- modular JavaScript app with projects and localStorage persistence
+- **[Todo List](https://github.com/Katusyo/todo-list)** -- modular JavaScript app with projects and localStorage persistence
    - https://katusyo.github.io/todo-list/
-- **Weather App** -- live weather API, async/await, webpack build
+- **[Weather App](https://github.com/Katusyo/weather)** -- live weather API, async/await, webpack build
    - https://katusyo.github.io/weather/
-- **Knights Travails** -- finds the shortest route for a knight between any two squares on a chessboard (breadth-first search), with an interactive animated board.
-   - [Knights Github repository](https://github.com/Katusyo/knight)
+- **[Knights Travails](https://github.com/Katusyo/knight)** -- finds the shortest route for a knight between any two squares on a chessboard (breadth-first search), with an interactive animated board.
    - [Live demo](https://katusyo.github.io/knight/)
 - **[Restaurant Page](https://github.com/Katusyo/restaurant)** — "VP Dim Sum", a webpack single-page restaurant site with tabbed menu pages
 - **[Library](https://github.com/Katusyo/library)** — a vanilla JavaScript book tracker with add/remove and read-status tracking, saved to localStorage
