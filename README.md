@@ -4,8 +4,9 @@ Aspiring web developer based in Tokyo, Japan, changing careers into programming.
 I'm open to front-end, back-end and full stack roles.
 
 ## What I'm doing now
-- Working through The Odin Project (JavaScript course -- just completed data structures(Knights Travails, BST, HashMap)
-- Building projects with vanilla JavaScript, webpack and Jest while I study
+- Working through The Odin Project (JavaScript and Advanced HTML & CSS complete, React next)
+- Just shipped my [portfolio homepage](https://katusyo.github.io/homepage/), a responsive page showcasing eight projects
+- Teacher by day, studying for the JLPT N2, and a Code for Japan member
 
 ## Background
 - Harvard CS50 -- final project: game built in Scratch
@@ -17,6 +18,8 @@ I'm open to front-end, back-end and full stack roles.
 
 ## Featured projects
 
+-**[Portfolio Homepage](https;//katusyo.github.io/homepage/)** -- responsive portfolio built in Advanced HTML & CSS, showcasing the projects below.
+[Source](https://github.com/Katusyo/homepage)
 - **[Battleship](https://github.com/Katusyo/battleship)** -- the classic strategy game in vanilla JavaScript. Game logic built test-first with Jest (25 tests), a hunt-and-target AI opponent, drag-and-drop ship placement, and a 2-player pass-and-play mode.
   [Play it live](https://katusyo.github.io/battleship/)
 - **[Todo List](https://github.com/Katusyo/todo-list)** -- modular JavaScript app with projects and localStorage persistence
@@ -31,3 +34,4 @@ I'm open to front-end, back-end and full stack roles.
 ## Languages
 - English: native level
 - Cantonese: casual conversation level
+- Japanese: limited working proficiency, studying for JLPT N2
