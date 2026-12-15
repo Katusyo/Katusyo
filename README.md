@@ -18,7 +18,7 @@ I'm open to front-end, back-end and full stack roles.
 
 ## Featured projects
 
--**[Portfolio Homepage](https;//katusyo.github.io/homepage/)** -- responsive portfolio built in Advanced HTML & CSS, showcasing the projects below.
+- **[Portfolio Homepage](https;//katusyo.github.io/homepage/)** -- responsive portfolio built in Advanced HTML & CSS, showcasing the projects below.
 [Source](https://github.com/Katusyo/homepage)
 - **[Battleship](https://github.com/Katusyo/battleship)** -- the classic strategy game in vanilla JavaScript. Game logic built test-first with Jest (25 tests), a hunt-and-target AI opponent, drag-and-drop ship placement, and a 2-player pass-and-play mode.
   [Play it live](https://katusyo.github.io/battleship/)
